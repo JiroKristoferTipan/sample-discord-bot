@@ -1,6 +1,4 @@
-```
 Good morning! This bot uses discord.js to create some functions. Currently ang meron ay listen for specific messages, slash commands and get user input from buttons. Refer to the links below on where to find all the documentation you need.
-```
 
 References:
 - https://discord.com/developers/applications (creating the bot and invite link)
