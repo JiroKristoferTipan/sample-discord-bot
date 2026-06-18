@@ -1,0 +1,17 @@
+{
+  "name": "testbot",
+  "version": "1.0.0",
+  "description": "demo ng discord bot",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "notes.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4"
+  }
+}
